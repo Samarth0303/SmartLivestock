@@ -1,0 +1,64 @@
+{
+  "test_loss": 0.22278273105621338,
+  "test_accuracy": 0.9137576818466187,
+  "class_names": [
+    "foot-and-mouth",
+    "healthy",
+    "lumpy"
+  ],
+  "train_counts": {
+    "foot-and-mouth": 521,
+    "healthy": 904,
+    "lumpy": 844
+  },
+  "confusion_matrix": [
+    [
+      99,
+      9,
+      4
+    ],
+    [
+      3,
+      178,
+      13
+    ],
+    [
+      3,
+      10,
+      168
+    ]
+  ],
+  "classification_report": {
+    "foot-and-mouth": {
+      "precision": 0.9428571428571428,
+      "recall": 0.8839285714285714,
+      "f1-score": 0.9124423963133641,
+      "support": 112.0
+    },
+    "healthy": {
+      "precision": 0.9035532994923858,
+      "recall": 0.9175257731958762,
+      "f1-score": 0.9104859335038363,
+      "support": 194.0
+    },
+    "lumpy": {
+      "precision": 0.9081081081081082,
+      "recall": 0.9281767955801105,
+      "f1-score": 0.9180327868852459,
+      "support": 181.0
+    },
+    "accuracy": 0.9137577002053389,
+    "macro avg": {
+      "precision": 0.9181728501525456,
+      "recall": 0.9098770467348527,
+      "f1-score": 0.9136537055674822,
+      "support": 487.0
+    },
+    "weighted avg": {
+      "precision": 0.9142852313533685,
+      "recall": 0.9137577002053389,
+      "f1-score": 0.9137407677886458,
+      "support": 487.0
+    }
+  }
+}

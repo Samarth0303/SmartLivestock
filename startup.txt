@@ -1,0 +1,20 @@
+.\.venv-ml\Scripts\Activate.ps1
+
+# SmartLivestock System Startup Commands
+
+1. ML Inference Microservice (TensorFlow / Keras 2.15.1 in Python 3.11 .venv-ml):
+& "D:\Desktop\Samarth\VIT CODE APEX\.venv-ml\Scripts\python.exe" "ml\inference_service.py" --serve --port 8001
+# Note: If the inference microservice is not active, the backend automatically uses its built-in .venv-ml runner fallback.
+
+2. Backend Application Server (FastAPI on port 8000):
+python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
+
+3. Frontend Web Application (React + Vite):
+cd frontend
+npm run dev -- --port 5173
+# Or production preview:
+npm run preview -- --port 4173
+
+4. Interactive Swagger UI API Docs:
+http://localhost:8000/docs
+# Endpoint: POST /api/predictions/cow-disease-image

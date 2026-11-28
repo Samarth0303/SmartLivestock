@@ -1,0 +1,99 @@
+# ==============================================================================
+# SmartLivestock Git Ignore Configuration
+# ==============================================================================
+
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+.venv/
+.venv*/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js & Web Build Outputs
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.npm
+.eslintcache
+.stylelintcache
+
+# Environment Variables & Private Secrets
+.env
+.env.*
+backend/.env
+frontend/.env
+*.local
+*.secret
+
+# Allow template/example configurations
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Databases & Backups (Prevent leakage of user tables & state)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.backup*
+smartlivestock.db
+smartlivestock.db.*
+
+# Datasets & Training Data Splits (Keep repository lightweight)
+Dataset/
+Dataset_Cleaned/
+Dataset_Poultry_Cleaned/
+datasets/
+dataset/
+split_v2/
+ml/data_split/
+ml/data_split_v2/
+Test data/
+
+# User Uploads & Media
+uploads/
+backend/uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+!frontend/src/assets/**
+!ml/saved_model/*.png
+!ml/saved_model_v2/*.png
+
+# Large Pre-trained Models / Checkpoints (Recommend Git LFS or external release)
+# If tracking via Git LFS, remove or keep as managed pointers
+*.pt
+
+# Logs & Runtime State
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db

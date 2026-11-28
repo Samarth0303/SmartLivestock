@@ -1,0 +1,1 @@
+# SmartLivestock FastAPI Application Package
