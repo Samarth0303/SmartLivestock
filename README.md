@@ -487,11 +487,4 @@ npm run build
 
 ---
 
-## Contributors
-
-- **Samarth** ([@GitHub-Username](https://github.com/)) — *Full-Stack Architecture, Database Design & AI Engineering*
-- **Team Bit Wizards / CodeApex** — *Research, Dataset Cleaning & UI/UX Design*
-
----
-
 *Licensed under the [MIT License](LICENSE).*
